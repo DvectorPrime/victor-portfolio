@@ -73,7 +73,7 @@ export default function Contact() {
           Let&apos;s Build Something Together.
         </h2>
         <p className="font-dm text-zinc-600 dark:text-zinc-400 text-center mt-3 max-w-lg mx-auto">
-          I&apos;m currently open to full-time roles, internships, and freelance work.
+          I&apos;m currently open to remote roles, internships, and freelance work.
           Have an idea or a project in mind? Let&apos;s talk.
         </p>
       </motion.div>

@@ -15,7 +15,7 @@ export default function Footer() {
         </p>
 
         <p className="font-dm text-zinc-600 text-xs text-center">
-          Building scalable backends. Crafting clean frontends.
+          Building scalable backend systems. Aspiring MLOps Engineer.
         </p>
 
         <div className="flex gap-4">

@@ -1,6 +1,28 @@
 export const projects = [
   {
+    id: 1, 
+    name: "LendIQ",
+    tagline: "ML-Powered Credit Scoring Platform",
+    description: "An intelligent, 3-tier credit decisioning platform built to expand financial inclusion. Features an MLOps pipeline running an XGBoost model, integrated with SHAP for explainable AI. The system assesses alternative data and provides loan officers with instant, transparent risk scores and approval recommendations.",
+    tech: ["Next.js", "Node/Express", "MongoDB", "FastAPI", "XGBoost"],
+    github: "https://github.com/DvectorPrime/lendiq",
+    live: "https://lendiq-eosin.vercel.app/",
+    image: "/projects/lendiq.png", 
+    featured: true
+  },
+  {
     id: 1,
+    name: "MamaCare AI",
+    tagline: "AI-Powered Maternal Healthcare",
+    description: "A comprehensive AI-driven maternal healthcare platform bridging the gap between expectant mothers and healthcare providers. Features dual dashboards for patients and providers, AI-powered lab report summarization (via Gemini), pregnancy risk assessments, real-time alerts, and multi-language voice accessibility to support users regardless of literacy level.",
+    tech: ["Next.js", "FastAPI", "MongoDB", "Firebase Auth", "Gemini AI", "TailwindCSS"],
+    github: "https://github.com/Orithon/MamaCare_AI",
+    live: "https://mamacare-piky.onrender.com/", 
+    image: "/projects/mamacare.png",
+    featured: false
+  },
+  {
+    id: 3,
     name: "FinPrime",
     tagline: "Personal Finance App",
     description: "A full-stack AI-powered personal finance platform. Users can track expenses, manage monthly budgets, and receive AI-driven insights to make smarter financial decisions. Features secure authentication, transaction categorization, and real-time spending alerts.",
@@ -8,10 +30,10 @@ export const projects = [
     github: "https://github.com/DvectorPrime/finprime-backend-app",
     live: "https://finprime.vercel.app/",
     image: "/projects/finprime.png",
-    featured: true
+    featured: false
   },
   {
-    id: 2,
+    id: 4,
     name: "VP Notes",
     tagline: "Notes Application",
     description: "A clean, responsive notes app for capturing and organizing thoughts. Supports creating, editing, and deleting notes with a minimal, distraction-free interface backed by Firebase.",
@@ -19,28 +41,6 @@ export const projects = [
     github: "https://github.com/DvectorPrime/notes-application",
     live: "https://notes-app-vn01.web.app/",
     image: "/projects/notes-app.png",
-    featured: false
-  },
-  {
-    id: 3,
-    name: "Multi-Step Form",
-    tagline: "Gaming Order Flow",
-    description: "A polished multi-step form UI for a gaming order experience. Guides users through a step-by-step purchase flow with field validation, animated step indicators, and a smooth UX.",
-    tech: ["React", "TailwindCSS", "Firebase"],
-    github: "https://github.com/DvectorPrime/multi-step-form",
-    live: "https://gamingorders-vnp01.web.app/",
-    image: "/projects/multi-step-form.png",
-    featured: false
-  },
-  {
-    id: 4,
-    name: "Music Player",
-    tagline: "Browser-Based Music Player",
-    description: "A browser-based music player that loads songs directly from your local folders. Features album art display, playback controls, a progress bar, and volume management — no server required.",
-    tech: ["HTML", "CSS", "JavaScript", "Firebase"],
-    github: "https://github.com/DvectorPrime/CodeAlpha_MusicPlayerUsingJavaScript",
-    live: "https://music-player-vn1.web.app/",
-    image: "/projects/music-player.png",
     featured: false
   },
   {

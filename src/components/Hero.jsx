@@ -9,7 +9,7 @@ import {
   FiLinkedin,
 } from 'react-icons/fi'
 
-const words = ['Full Stack Developer.', 'Backend Engineer.', 'Problem Solver.']
+const words = ['Full Stack Developer.', 'Backend Engineer.', 'Machine Learning Engineer.', 'Problem Solver.']
 
 const floatingDots = [
   { top: '18%', left: '14%', duration: 4.2, delay: 0 },
@@ -72,13 +72,6 @@ export default function Hero() {
         ))}
       </div>
 
-      <motion.div {...fadeUp(0)} className="relative z-10">
-        <span className="inline-flex items-center gap-2 border border-cyan-400/50 text-cyan-400 text-xs font-medium tracking-widest uppercase rounded-full px-4 py-1.5">
-          <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-          ✦ Open to Opportunities
-        </span>
-      </motion.div>
-
       <motion.div {...fadeUp(0.15)} className="relative z-10 mt-6">
         <h1
           className="font-syne text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-zinc-900 dark:text-zinc-100"
@@ -110,7 +103,7 @@ export default function Hero() {
         <p
           className="font-dm text-base md:text-lg text-zinc-600 dark:text-zinc-400 max-w-xl leading-relaxed"
         >
-          I build scalable backends and pixel-perfect frontends — turning complex ideas
+          I build scalable systems, turning complex ideas
           into seamless digital experiences.
         </p>
       </motion.div>

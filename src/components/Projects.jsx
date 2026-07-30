@@ -35,8 +35,7 @@ export default function Projects() {
           Things I&apos;ve Built
         </h2>
         <p className="font-dm text-zinc-600 dark:text-zinc-500 mt-3 max-w-xl">
-          A selection of projects that showcase my range across full-stack and frontend
-          development.
+          A selection of projects that showcase my range across full-stack development and machine learning.
         </p>
       </motion.div>
 

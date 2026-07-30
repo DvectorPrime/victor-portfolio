@@ -7,8 +7,8 @@ const placeholderImage =
 const statCards = [
   { value: '5+', label: 'Projects Built' },
   { value: 'Full Stack', label: 'Development' },
-  { value: 'CS', label: 'Student' },
-  { value: 'Open', label: 'To Work ✦' },
+  { value: 'ML', label: 'Engineering' },
+  { value: 'Aspiring', label: 'MLOps Engineer' },
 ]
 
 const staggerContainer = {
@@ -81,12 +81,7 @@ export default function About() {
               variants={staggerChild}
               className="font-dm text-zinc-600 dark:text-zinc-400 leading-relaxed text-base mt-4 max-w-prose"
             >
-              I&apos;m Victor, a naturally curious problem-solver who loves turning complex ideas
-              into seamless digital experiences. As a Full-Stack Engineer, I build scalable,
-              high-performance web applications, thriving at the intersection of pixel-perfect
-              frontend design and robust backend logic. Currently a Computer Science student,
-              I am constantly exploring new technologies to build smarter, faster, and more
-              resilient digital solutions.
+              I&apos;m Victor, a Computer Science student and Full-Stack Engineer with a deep focus on system architecture and core logic. While I build applications from end to end, my core focus is on backend architecture, robust APIs, and scalable data systems. With a strong interest in Machine Learning and MLOps, I thrive on bridging the gap between data science and software engineering, building the infrastructure to serve intelligent, production-ready ML models.
             </motion.p>
 
             <motion.div variants={staggerChild} className="grid grid-cols-2 gap-4 mt-8">

@@ -7,7 +7,11 @@ const skillCategories = [
   },
   {
     category: 'Backend',
-    skills: ['Node.js', 'Express.js'],
+    skills: ['Node.js', 'Express.js', 'FastAPI'],
+  },
+  {
+    category: 'Machine Learning',
+    skills: ['Python', 'Scikit-Learn', 'XGBoost', 'Pandas', 'SHAP'],
   },
   {
     category: 'Databases',
@@ -21,7 +25,7 @@ const skillCategories = [
     category: 'Tools',
     skills: ['Git', 'GitHub', 'REST APIs'],
   },
-]
+];
 
 const containerVariants = {
   hidden: { opacity: 0, y: 40 },
